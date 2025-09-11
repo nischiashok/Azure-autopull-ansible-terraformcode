@@ -1,5 +1,5 @@
 variable "ip_configuration_subnet_id" {
-  default = "/subscriptions/e0be8e24-25e7-4901-ad14-ea389c0f1289/resourceGroups/project-setup-1/providers/Microsoft.Network/virtualNetworks/test/subnets/default"
+  default = "/subscriptions/e0be8e24-25e7-4901-ad14-ea389c0f1289/resourceGroups/project-setup-1/providers/Microsoft.Network/virtualNetworks/test-network/subnets/default"
 }
 
 variable "location" {
@@ -11,7 +11,7 @@ variable "rg_name" {
 }
 
 variable "storage_image_reference_id" {
-  default = "/subscriptions/e0be8e24-25e7-4901-ad14-ea389c0f1289/resourceGroups/project-setup-1/providers/Microsoft.Compute/images/local-devops-pratice"
+  default = "/subscriptions/e0be8e24-25e7-4901-ad14-ea389c0f1289/resourcegroups/project-setup-1/providers/Microsoft.Compute/images/local-devops-practice"
 }
 
 variable "zone_name" {
